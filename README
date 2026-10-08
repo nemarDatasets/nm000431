@@ -1,0 +1,29 @@
+# Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa, de Seta et al., 2026)
+
+Continuous subthalamic nucleus (STN) local field potentials from two people with Parkinson's disease implanted with a
+sensing deep brain stimulation system, from the code-and-data release of "Activity-dependent adaptive deep brain stimulation
+improves gait in Parkinson's disease" (Nature Medicine 2026). These are the example data shipped with the authors' decoder
+(release 2_CODE/DECODER/README.md): P3 = example participant for L-DOPA (medication-state) classification; P4 = example
+participant for locomotor-activity classification, MED-ON and MED-OFF recordings.
+
+## Source
+- Zenodo: Stefano Scafa, Valeria de Seta, Ruijia Wang, Paula Sánchez López et al. doi:10.5281/zenodo.19371521 (2026-04-01). License CC-BY-4.0.
+- The single release zip (1.7 GB, md5 verified) is mostly analysis code, a packed conda environment and processed results
+  (PSDs per state, decoder outputs, gait metrics). Only the continuous recordings (.fif) are converted here; the .fif files,
+  the label legends (Triggerdef) and the decoder README are in `sourcedata/zenodo-19371521/` with their release paths.
+  The rest of the release is not mirrored (code and derived figure data; see Zenodo).
+- Duplicates removed: 4 .fif files under 1_DATA_and_SCRIPTS/FIG5_Therapy_implementation are byte-identical to the decoder copies.
+
+## Contents
+- 7 recordings, 2.08 h, 250 Hz. Channels LEFT / RIGHT = STN LFP per hemisphere (type DBS), TRIGGER = label
+  channel (TRIG). Values unchanged from the .fif; the .fif marks them as volts but their magnitude (median |x| about 3-8)
+  indicates another unit (likely µV), so `units` = n/a.
+- `acq-medoff` / `acq-medon` (P3, P4) from the release file/folder names; `acq-testset` = P3 test recording for the pseudo-online decoding
+  (no labels). P4 `run-N` = the release file number.
+- `events.tsv`: constant segments of the TRIGGER channel with their value.
+
+## Localisation
+STN, left/right from the channel names. No coordinates or contact pairs are released.
+
+## Privacy
+The .fif files have no measurement date and no subject info (checked with MNE); participant codes P3/P4 only.

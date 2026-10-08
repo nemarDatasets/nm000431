@@ -1,0 +1,61 @@
+{
+  "Name": "Subthalamic LFP from a sensing DBS device: example decoder recordings of the activity-dependent adaptive DBS study (Scafa, de Seta et al., 2026)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Stefano Scafa",
+    "Valeria de Seta",
+    "Ruijia Wang",
+    "Paula Sánchez López",
+    "Andrea Sánchez López",
+    "Camille Varescon",
+    "Icare Sakr",
+    "Nadia Bérard",
+    "Lea Bole-Feysot",
+    "Céline Deschenaux",
+    "Ian Enderli",
+    "Yohann Thenaisie",
+    "Morgane Burri",
+    "Frédéric Merlos",
+    "Vanessa Fleury",
+    "Ettore Accolla",
+    "Benoit Wicki",
+    "Andria Tziakouri",
+    "Cécile Hübsch",
+    "Mayte Castro Jiménez",
+    "Julien F. Bally",
+    "Alessandro Puiatti",
+    "Kyuhwa Lee",
+    "Henri Lorach",
+    "Antoine Collomb-Clerc",
+    "Jocelyne Bloch",
+    "Eduardo M. Moraud"
+  ],
+  "HowToAcknowledge": "Cite Scafa S, de Seta V, et al. (2026) Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease. Nature Medicine; and the Zenodo record doi:10.5281/zenodo.19371521.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.19371521"
+  ],
+  "Keywords": [
+    "subthalamic nucleus",
+    "local field potential",
+    "adaptive deep brain stimulation",
+    "gait",
+    "Parkinson's disease",
+    "decoder",
+    "levodopa"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.19371521",
+      "URL": "https://zenodo.org/records/19371521",
+      "Version": "Zenodo record 19371521 (published 2026-04-01)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "b3w10_convert_adbs.py",
+      "Description": "The continuous .fif recordings of the release (decoder example data) written as BrainVision float32, values unchanged; TRIGGER label channel kept and summarised in events.tsv. Code in code/."
+    }
+  ]
+}

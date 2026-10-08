@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Start of a constant segment of the TRIGGER (label) channel",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the segment",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Always 'label'"
+  },
+  "value": {
+    "Description": "TRIGGER value in the segment; legends in sourcedata/zenodo-19371521/.../Triggerdef/*.txt (0 = no label)"
+  },
+  "sample": {
+    "Description": "0-based first sample of the segment"
+  }
+}

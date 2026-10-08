@@ -1,0 +1,9 @@
+{
+  "SpatialReference": "n/a (no coordinates released)",
+  "anatomical_label": {
+    "Description": "Target structure"
+  },
+  "hemisphere": {
+    "Description": "From the channel name"
+  }
+}

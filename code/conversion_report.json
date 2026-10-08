@@ -1,0 +1,149 @@
+{
+ "runs": [
+  {
+   "n_samples": 1212637,
+   "sfreq": 250.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 2.9608787485813082e-05,
+   "roundtrip_ok": true,
+   "duration_s": 4850.548,
+   "stem": "sub-P3_task-decoder_acq-testset",
+   "file": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P3/fif/Test/TestSet.fif",
+   "amp": 6.539891448,
+   "unit": "n/a",
+   "n_events": 0,
+   "labels": []
+  },
+  {
+   "n_samples": 269700,
+   "sfreq": 250.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 5.881740003133018e-05,
+   "roundtrip_ok": true,
+   "duration_s": 1078.8,
+   "stem": "sub-P3_task-decoder_acq-medoff",
+   "file": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P3/fif/dataFile_OFF.fif",
+   "amp": 6.983273919,
+   "unit": "n/a",
+   "n_events": 44,
+   "labels": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "n_samples": 256000,
+   "sfreq": 250.0,
+   "n_channels": 2,
+   "float32_max_abs_err": 6.092795001677587e-05,
+   "roundtrip_ok": true,
+   "duration_s": 1024.0,
+   "stem": "sub-P3_task-decoder_acq-medon",
+   "file": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P3/fif/dataFile_ON.fif",
+   "amp": 7.8700388611,
+   "unit": "n/a",
+   "n_events": 42,
+   "labels": [
+    0.0,
+    2.0
+   ]
+  },
+  {
+   "n_samples": 31018,
+   "sfreq": 250.0,
+   "n_channels": 3,
+   "float32_max_abs_err": 3.757324222419811e-06,
+   "roundtrip_ok": true,
+   "duration_s": 124.072,
+   "stem": "sub-P4_task-decoder_acq-medoff_run-7",
+   "file": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/OFF/fif/dataFile_7.fif",
+   "amp": 3.7235181,
+   "unit": "n/a",
+   "n_events": 88,
+   "labels": [
+    0.0,
+    1.0,
+    3.0,
+    7.0
+   ]
+  },
+  {
+   "n_samples": 36454,
+   "sfreq": 250.0,
+   "n_channels": 3,
+   "float32_max_abs_err": 3.6376953147509994e-06,
+   "roundtrip_ok": true,
+   "duration_s": 145.816,
+   "stem": "sub-P4_task-decoder_acq-medoff_run-8",
+   "file": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/OFF/fif/dataFile_8.fif",
+   "amp": 3.9491858,
+   "unit": "n/a",
+   "n_events": 88,
+   "labels": [
+    0.0,
+    1.0,
+    3.0,
+    7.0
+   ]
+  },
+  {
+   "n_samples": 38670,
+   "sfreq": 250.0,
+   "n_channels": 3,
+   "float32_max_abs_err": 3.7792968754502e-06,
+   "roundtrip_ok": true,
+   "duration_s": 154.68,
+   "stem": "sub-P4_task-decoder_acq-medon_run-2",
+   "file": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/ON/fif/dataFile_2.fif",
+   "amp": 3.4978502,
+   "unit": "n/a",
+   "n_events": 110,
+   "labels": [
+    0.0,
+    1.0,
+    3.0,
+    7.0
+   ]
+  },
+  {
+   "n_samples": 31700,
+   "sfreq": 250.0,
+   "n_channels": 3,
+   "float32_max_abs_err": 3.6376953147509994e-06,
+   "roundtrip_ok": true,
+   "duration_s": 126.8,
+   "stem": "sub-P4_task-decoder_acq-medon_run-3",
+   "file": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/ON/fif/dataFile_3.fif",
+   "amp": 3.3850164,
+   "unit": "n/a",
+   "n_events": 100,
+   "labels": [
+    0.0,
+    1.0,
+    3.0,
+    7.0
+   ]
+  }
+ ],
+ "duplicates": [
+  {
+   "file": "ActivityDependentDBS_DATA_CODE/1_DATA_and_SCRIPTS/FIG5_Therapy_implementation/DATA/P4/fif/dataFile_2.fif",
+   "same_as": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/ON/fif/dataFile_2.fif"
+  },
+  {
+   "file": "ActivityDependentDBS_DATA_CODE/1_DATA_and_SCRIPTS/FIG5_Therapy_implementation/DATA/P4/fif/dataFile_3.fif",
+   "same_as": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/ON/fif/dataFile_3.fif"
+  },
+  {
+   "file": "ActivityDependentDBS_DATA_CODE/1_DATA_and_SCRIPTS/FIG5_Therapy_implementation/DATA/P4/fif/dataFile_7.fif",
+   "same_as": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/OFF/fif/dataFile_7.fif"
+  },
+  {
+   "file": "ActivityDependentDBS_DATA_CODE/1_DATA_and_SCRIPTS/FIG5_Therapy_implementation/DATA/P4/fif/dataFile_8.fif",
+   "same_as": "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/OFF/fif/dataFile_8.fif"
+  }
+ ],
+ "files": [
+  "ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/README.md"
+ ]
+}
