@@ -1,0 +1,202 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Stefano Scafa": {},
+    "Valeria de Seta": {
+      "orcid": "0000-0001-8796-8775",
+      "affiliations": [
+        {
+          "name": "Centre Hospitalier Universitaire Vaudois",
+          "identifier": "https://ror.org/05a353079",
+          "scheme": "ROR"
+        },
+        {
+          "name": "École Polytechnique Fédérale de Lausanne",
+          "identifier": "https://ror.org/02s376052",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Ruijia Wang": {},
+    "Paula Sánchez López": {},
+    "Andrea Sánchez López": {},
+    "Camille Varescon": {},
+    "Icare Sakr": {},
+    "Nadia Bérard": {},
+    "Lea Bole-Feysot": {},
+    "Céline Deschenaux": {},
+    "Ian Enderli": {},
+    "Yohann Thenaisie": {
+      "orcid": "0000-0002-9936-5821",
+      "affiliations": [
+        {
+          "name": "Centre Hospitalier Universitaire Vaudois",
+          "identifier": "https://ror.org/05a353079",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Morgane Burri": {},
+    "Frédéric Merlos": {},
+    "Vanessa Fleury": {},
+    "Ettore Accolla": {
+      "orcid": "0000-0003-1234-8808",
+      "affiliations": [
+        {
+          "name": "Université de Fribourg Département de médecine"
+        },
+        {
+          "name": "HFR Fribourg Hôpital cantonal"
+        }
+      ]
+    },
+    "Benoit Wicki": {},
+    "Andria Tziakouri": {},
+    "Cécile Hübsch": {},
+    "Mayte Castro Jiménez": {},
+    "Julien F. Bally": {
+      "orcid": "0000-0002-0970-8844",
+      "affiliations": [
+        {
+          "name": "Centre Hospitalier Universitaire Vaudois",
+          "identifier": "https://ror.org/05a353079",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Alessandro Puiatti": {
+      "orcid": "0000-0002-9745-1515",
+      "affiliations": [
+        {
+          "name": "University of Applied Sciences and Arts of Southern Switzerland"
+        }
+      ]
+    },
+    "Kyuhwa Lee": {},
+    "Henri Lorach": {
+      "orcid": "0000-0003-4337-2798",
+      "affiliations": [
+        {
+          "name": "University of Lausanne",
+          "identifier": "https://ror.org/019whta54",
+          "scheme": "ROR"
+        },
+        {
+          "name": "École Polytechnique Fédérale de Lausanne",
+          "identifier": "https://ror.org/02s376052",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Antoine Collomb-Clerc": {
+      "orcid": "0000-0002-5687-0852",
+      "affiliations": [
+        {
+          "name": "École Polytechnique Fédérale de Lausanne",
+          "identifier": "https://ror.org/02s376052",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Jocelyne Bloch": {
+      "orcid": "0000-0002-6405-1590",
+      "affiliations": [
+        {
+          "name": "Centre Hospitalier Universitaire Vaudois",
+          "identifier": "https://ror.org/05a353079",
+          "scheme": "ROR"
+        },
+        {
+          "name": "École Polytechnique Fédérale de Lausanne",
+          "identifier": "https://ror.org/02s376052",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Eduardo M. Moraud": {
+      "orcid": "0000-0002-6148-7065",
+      "affiliations": [
+        {
+          "name": "École Polytechnique Fédérale de Lausanne",
+          "identifier": "https://ror.org/02s376052",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Centre Hospitalier Universitaire Vaudois",
+          "identifier": "https://ror.org/05a353079",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19371521",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000431",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000431",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Subthalamic LFP from a sensing DBS device: example decoder recordings of the activity-dependent adaptive DBS study (Scafa, de Seta et al., 2026)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "44.64 MB (22 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".fif",
+    ".json",
+    ".log",
+    ".md",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The data are example recordings shipped with the decoder from the code-and-data release of the study 'Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease' (Scafa, de Seta et al., Nature Medicine, 2026), covering L-DOPA medication-state classification (P3) and locomotor-activity classification in MED-ON and MED-OFF states (P4). Seven recordings (about 2.08 h, 250 Hz) are provided in BrainVision format with a trigger label channel summarised in events.tsv.",
+  "methods_description": "Bilateral STN LFPs (LEFT/RIGHT channels) were recorded at 250 Hz with a sensing DBS device, together with a TRIGGER label channel. Original continuous .fif files were converted to BrainVision float32 with values unchanged, and constant segments of the trigger channel were summarised as events.",
+  "keywords": [
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "subthalamic nucleus"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
+    },
+    {
+      "term": "adaptive deep brain stimulation"
+    },
+    {
+      "term": "gait"
+    },
+    {
+      "term": "levodopa"
+    }
+  ],
+  "source_hash": "41ca7c4b9ac3bc3dd7aafc33a3403cebcdb1e1d122864bb3faa6be279f3529e6"
+}
