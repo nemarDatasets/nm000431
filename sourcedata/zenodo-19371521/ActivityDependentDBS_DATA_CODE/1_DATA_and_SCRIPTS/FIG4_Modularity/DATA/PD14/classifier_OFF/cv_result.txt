@@ -1,0 +1,31 @@
+Cross validation took 70 seconds.
+
+- Class information
+68 epochs, 126 samples per epoch, 182 feature dimension (total 8568 samples)
+REST: 21 trials
+WALK: 25 trials
+STAND: 22 trials
+
+- Experiment condition
+Sampling frequency: 250.000 Hz
+Spatial filter: None (channels: None)
+Spectral filter: None
+Notch filter: None
+Channels: ONE THREE LEFT,ZERO TWO RIGHT
+PSD range: 10.0 - 100.0 Hz
+Window step: 4.00 msec
+Window size: 1000.0 msec
+Epoch range: [0, 1.5] sec
+Decimation factor: 1
+
+- Average CV accuracy over 68 epochs (random seed=0)
+Classifier: RF, n_estimators=1000, max_features=auto, max_depth=5, oob_score=False, class_weight=balanced_subsample, random_state=666
+
+- Confusion Matrix
+Y: ground-truth, X: predicted
+REST         WALK         STAND        
+0.51         0.26         0.22         
+0.13         0.74         0.13         
+0.30         0.31         0.39         
+Average accuracy: 0.55
+Average F1 score: 0.53
