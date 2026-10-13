@@ -57,5 +57,8 @@
       "Name": "b3w10_convert_adbs.py",
       "Description": "The continuous .fif recordings of the release (decoder example data) written as BrainVision float32, values unchanged; TRIGGER label channel kept and summarised in events.tsv. Code in code/."
     }
+  ],
+  "EthicsApprovals": [
+    "All experiments were approved by the Ethical Committee of the Canton de Vaud, Switzerland (ref PB_2017-00064). Informed consent was obtained before each recording."
   ]
 }
