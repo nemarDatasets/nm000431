@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Subthalamic LFP from a sensing DBS device: example decoder recordings of the activity-dependent adaptive DBS study (Scafa, de Seta et al., 2026)",
+  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The data are example recordings shipped with the decoder from the code-and-data release of the study 'Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease' (Scafa, de Seta et al., Nature Medicine, 2026), covering L-DOPA medication-state classification (P3) and locomotor-activity classification in MED-ON and MED-OFF states (P4). Recordings were converted to BrainVision format at 250 Hz with a trigger label channel summarised in events.tsv. Note on units: the source .fif files label values as volts, but their magnitude (median |x| about 3-8) suggests another unit (likely µV), so units are recorded as n/a.",
+  "methods_description": "Bilateral STN LFPs (LEFT/RIGHT channels) were recorded at 250 Hz with a sensing DBS device, along with a TRIGGER label channel. Continuous .fif recordings from the original release were converted to BrainVision float32 with values unchanged. Trigger segments were summarised as events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Stefano Scafa": {},
     "Valeria de Seta": {
@@ -130,53 +135,14 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.19371521",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000431",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000431",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Subthalamic LFP from a sensing DBS device: example decoder recordings of the activity-dependent adaptive DBS study (Scafa, de Seta et al., 2026)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "44.64 MB (22 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".fif",
-    ".json",
-    ".log",
-    ".md",
-    ".py",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The data are example recordings shipped with the decoder from the code-and-data release of the study 'Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease' (Scafa, de Seta et al., Nature Medicine, 2026), covering L-DOPA medication-state classification (P3) and locomotor-activity classification in MED-ON and MED-OFF states (P4). Seven recordings (about 2.08 h, 250 Hz) are provided in BrainVision format with a trigger label channel summarised in events.tsv.",
-  "methods_description": "Bilateral STN LFPs (LEFT/RIGHT channels) were recorded at 250 Hz with a sensing DBS device, together with a TRIGGER label channel. Original continuous .fif files were converted to BrainVision float32 with values unchanged, and constant segments of the trigger channel were summarised as events.",
   "keywords": [
     {
-      "term": "local field potential"
+      "term": "Local field potential"
     },
     {
-      "term": "subthalamic nucleus"
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -195,8 +161,86 @@
       "term": "gait"
     },
     {
-      "term": "levodopa"
+      "term": "Levodopa",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
+    },
+    {
+      "term": "decoder"
     }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19371521",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000431",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000431",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "443 MB (229 files)"
+  ],
+  "formats": [
+    ".bat",
+    ".bib",
+    ".bin",
+    ".cmd",
+    ".csv",
+    ".db",
+    ".dll",
+    ".eeg",
+    ".egg-info/PKG-INFO",
+    ".eps",
+    ".fif",
+    ".fig",
+    ".gitignore",
+    ".gradle",
+    ".h",
+    ".html",
+    ".iml",
+    ".ini",
+    ".jar",
+    ".java",
+    ".jpg",
+    ".json",
+    ".lay",
+    ".lock",
+    ".log",
+    ".m",
+    ".mat",
+    ".matlab",
+    ".md",
+    ".name",
+    ".pdf",
+    ".pkl",
+    ".png",
+    ".properties",
+    ".py",
+    ".pyc",
+    ".rtf",
+    ".tsv",
+    ".txt",
+    ".ui",
+    ".vhdr",
+    ".vmrk",
+    ".xlsx",
+    ".xml",
+    ".xyz",
+    ".yml"
   ],
   "source_hash": "41ca7c4b9ac3bc3dd7aafc33a3403cebcdb1e1d122864bb3faa6be279f3529e6"
 }
