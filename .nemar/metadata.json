@@ -2,12 +2,14 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Subthalamic LFP from a sensing DBS device: example decoder recordings of the activity-dependent adaptive DBS study (Scafa, de Seta et al., 2026)",
-  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The data are example recordings shipped with the decoder from the code-and-data release of the study 'Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease' (Scafa, de Seta et al., Nature Medicine, 2026), covering L-DOPA medication-state classification (P3) and locomotor-activity classification in MED-ON and MED-OFF states (P4). Recordings were converted to BrainVision format at 250 Hz with a trigger label channel summarised in events.tsv. Note on units: the source .fif files label values as volts, but their magnitude (median |x| about 3-8) suggests another unit (likely µV), so units are recorded as n/a.",
-  "methods_description": "Bilateral STN LFPs (LEFT/RIGHT channels) were recorded at 250 Hz with a sensing DBS device, along with a TRIGGER label channel. Continuous .fif recordings from the original release were converted to BrainVision float32 with values unchanged. Trigger segments were summarised as events.",
+  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The recordings are the example data distributed with the decoder from the activity-dependent adaptive DBS study. They include medication-state (L-DOPA) classification data for one participant and locomotor-activity classification data (MED-ON and MED-OFF) for another, sampled at 250 Hz with a label trigger channel.",
+  "methods_description": "Bilateral STN LFPs were recorded at 250 Hz from a sensing DBS device, together with a TRIGGER label channel. The original .fif recordings were converted to BrainVision float32 with values unchanged, and constant segments of the trigger channel were summarised in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Stefano Scafa": {},
+    "Stefano Scafa": {
+      "orcid": "0009-0003-0707-7158"
+    },
     "Valeria de Seta": {
       "orcid": "0000-0001-8796-8775",
       "affiliations": [
@@ -23,12 +25,18 @@
         }
       ]
     },
-    "Ruijia Wang": {},
+    "Ruijia Wang": {
+      "orcid": "0000-0001-5018-5398"
+    },
     "Paula Sánchez López": {},
-    "Andrea Sánchez López": {},
+    "Andrea Sánchez López": {
+      "orcid": "0009-0002-1453-6079"
+    },
     "Camille Varescon": {},
     "Icare Sakr": {},
-    "Nadia Bérard": {},
+    "Nadia Bérard": {
+      "orcid": "0000-0002-2082-4221"
+    },
     "Lea Bole-Feysot": {},
     "Céline Deschenaux": {},
     "Ian Enderli": {},
@@ -43,7 +51,9 @@
       ]
     },
     "Morgane Burri": {},
-    "Frédéric Merlos": {},
+    "Frédéric Merlos": {
+      "orcid": "0009-0008-1018-5260"
+    },
     "Vanessa Fleury": {},
     "Ettore Accolla": {
       "orcid": "0000-0003-1234-8808",
@@ -59,7 +69,9 @@
     "Benoit Wicki": {},
     "Andria Tziakouri": {},
     "Cécile Hübsch": {},
-    "Mayte Castro Jiménez": {},
+    "Mayte Castro Jiménez": {
+      "orcid": "0000-0003-4165-4804"
+    },
     "Julien F. Bally": {
       "orcid": "0000-0002-0970-8844",
       "affiliations": [
@@ -78,7 +90,9 @@
         }
       ]
     },
-    "Kyuhwa Lee": {},
+    "Kyuhwa Lee": {
+      "orcid": "0000-0002-3854-4690"
+    },
     "Henri Lorach": {
       "orcid": "0000-0003-4337-2798",
       "affiliations": [
@@ -137,12 +151,10 @@
   },
   "keywords": [
     {
-      "term": "Local field potential"
+      "term": "local field potential"
     },
     {
-      "term": "Subthalamic Nucleus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
+      "term": "subthalamic nucleus"
     },
     {
       "term": "Deep Brain Stimulation",
@@ -155,18 +167,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "adaptive deep brain stimulation"
+      "term": "adaptive DBS"
     },
     {
       "term": "gait"
     },
     {
-      "term": "Levodopa",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007980"
-    },
-    {
-      "term": "decoder"
+      "term": "levodopa"
     }
   ],
   "related_identifiers": [
@@ -183,6 +190,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000431",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41591-026-04432-4",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -242,5 +254,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "41ca7c4b9ac3bc3dd7aafc33a3403cebcdb1e1d122864bb3faa6be279f3529e6"
+  "source_hash": "92d71edae7dccc7fef76c26a5201e39ce9bebc80531f5c441d70e4119ff3b76c"
 }
