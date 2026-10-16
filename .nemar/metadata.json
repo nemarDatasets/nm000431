@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Subthalamic LFP from a sensing DBS device: example decoder recordings of the activity-dependent adaptive DBS study (Scafa, de Seta et al., 2026)",
-  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The recordings are the example data distributed with the decoder from the activity-dependent adaptive DBS study. They include medication-state (L-DOPA) classification data for one participant and locomotor-activity classification data (MED-ON and MED-OFF) for another, sampled at 250 Hz with a label trigger channel.",
-  "methods_description": "Bilateral STN LFPs were recorded at 250 Hz from a sensing DBS device, together with a TRIGGER label channel. The original .fif recordings were converted to BrainVision float32 with values unchanged, and constant segments of the trigger channel were summarised in events.tsv.",
+  "title": "Scafa-2026-activity-10.1038/s41591-026-04432-4",
+  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The data are the decoder example recordings from the release accompanying a study of activity-dependent adaptive deep brain stimulation for gait. They include medication-state (MED-ON/MED-OFF) recordings and locomotor-activity recordings, sampled at 250 Hz with a label trigger channel.",
+  "methods_description": "Bilateral STN LFPs were recorded at 250 Hz from a sensing DBS system, with a TRIGGER channel carrying state/activity labels. The original .fif recordings were converted to BrainVision format with values unchanged, and constant TRIGGER segments were summarised in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -157,9 +157,7 @@
       "term": "subthalamic nucleus"
     },
     {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+      "term": "adaptive deep brain stimulation"
     },
     {
       "term": "Parkinson Disease",
@@ -167,7 +165,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "adaptive DBS"
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
       "term": "gait"
@@ -254,5 +254,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "92d71edae7dccc7fef76c26a5201e39ce9bebc80531f5c441d70e4119ff3b76c"
+  "source_hash": "f72d960cdb2113fd1ddcb27817abb06ddc8979833d2b0d0b29c851462f66eb4d"
 }
