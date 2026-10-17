@@ -31,3 +31,7 @@ The .fif files have no measurement date and no subject info (checked with MNE); 
 ## Ethics
 
 Human recordings (Parkinson's disease, STN DBS). Ethics approval (verbatim from Scafa, de Seta et al. Nature Medicine 2026 doi:10.1038/s41591-026-04432-4, Ethics section): "All experiments were approved by the Ethical Committee of the Canton de Vaud, Switzerland (ref PB_2017-00064). Informed consent was obtained before each recording."
+
+## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
+
+Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Measured on 17 Oct 2026 (1 Hz high-pass): DBS robust SD 3.7-15.5 units (likely µV, not confirmed by the source).
