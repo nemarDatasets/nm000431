@@ -35,3 +35,7 @@ Human recordings (Parkinson's disease, STN DBS). Ethics approval (verbatim from 
 ## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
 
 Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. Measured on 17 Oct 2026 (1 Hz high-pass): DBS robust SD 3.7-15.5 units (likely µV, not confirmed by the source).
+
+## Units (updated 18 Oct 2026)
+
+DBS channels of 7 recordings now say µV in channels.tsv and in the BrainVision headers. Before, the unit was `n/a`, which MNE reads as volts (values 10^6 too large). Evidence: the article (Nat Med 2026, PMC13472876) records with a Medtronic Percept neurostimulator in BrainSense Streaming mode (250 Hz), whose time-domain exports are in µV; the release's `mat_to_fif.py` writes the values unscaled; robust SD 3.7-15.5 µV. TRIGGER stays n/a. Confidence: medium. Sample values (.eeg) are unchanged.

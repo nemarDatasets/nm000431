@@ -1,4 +1,4 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-LEFT	DBS	n/a	n/a	n/a	250.0	n/a	LEFT	good	n/a	STN LFP left hemisphere (fif channel LEFT; fif values as stored (labelled V in the fif, magnitude median |x| = 3.39 suggests another unit))
-RIGHT	DBS	n/a	n/a	n/a	250.0	n/a	RIGHT	good	n/a	STN LFP right hemisphere (fif channel RIGHT; fif values as stored (labelled V in the fif, magnitude median |x| = 3.39 suggests another unit))
+LEFT	DBS	µV	n/a	n/a	250.0	n/a	LEFT	good	n/a	STN LFP left hemisphere (fif channel LEFT; fif values as stored (labelled V in the fif, magnitude median |x| = 3.39 suggests another unit))
+RIGHT	DBS	µV	n/a	n/a	250.0	n/a	RIGHT	good	n/a	STN LFP right hemisphere (fif channel RIGHT; fif values as stored (labelled V in the fif, magnitude median |x| = 3.39 suggests another unit))
 TRIGGER	TRIG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	activity label channel (fif stim channel TRIGGER), values unchanged
