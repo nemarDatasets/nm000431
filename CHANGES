@@ -1,3 +1,7 @@
+1.0.2 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Subthalamic LFP from a sensing DBS device: decoder example recordings'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.1 2026-10-18
   - Units: DBS channels of 7 recordings declared µV in channels.tsv and the .vhdr headers (were n/a); data unchanged (fix-20261018).
 

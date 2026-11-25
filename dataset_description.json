@@ -1,5 +1,5 @@
 {
-  "Name": "Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa-2026-activity-10.1038/s41591-026-04432-4)",
+  "Name": "Subthalamic LFP from a sensing DBS device: decoder example recordings",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -60,5 +60,6 @@
   ],
   "EthicsApprovals": [
     "All experiments were approved by the Ethical Committee of the Canton de Vaud, Switzerland (ref PB_2017-00064). Informed consent was obtained before each recording."
-  ]
+  ],
+  "Version": "1.0.2"
 }

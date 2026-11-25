@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa-2026-activity-10.1038/s41591-026-04432-4)",
+  "title": "Subthalamic LFP from a sensing DBS device: decoder example recordings",
   "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The example recordings accompany a decoder for medication-state (L-DOPA) classification and locomotor-activity classification, with MED-ON and MED-OFF conditions. They were released with a study on activity-dependent adaptive deep brain stimulation for improving gait.",
   "methods_description": "Bilateral STN LFP was recorded at 250 Hz from a sensing DBS device, along with a TRIGGER label channel marking states. Seven recordings totaling about 2.08 hours were converted from .fif to BrainVision float32 with values unchanged. Constant segments of the trigger channel are summarized in events.tsv.",
   "license": "CC-BY-4.0",
