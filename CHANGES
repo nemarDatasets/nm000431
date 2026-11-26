@@ -1,3 +1,6 @@
+1.0.3 2026-11-26
+  - Privacy hygiene: removed 60 tooling-debris files of the code release (`__pycache__/`, `*.pyc`, `.idea/`) under `sourcedata/zenodo-19371521/`; README notes that the 2 identifier-screen JSON keys are third-party library metadata (gramm author contact email, jsonlab fictitious example address), not participant data. No data changed.
+
 1.0.2 2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Subthalamic LFP from a sensing DBS device: decoder example recordings'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.

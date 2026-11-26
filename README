@@ -39,3 +39,8 @@ Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) ho
 ## Units (updated 18 Oct 2026)
 
 DBS channels of 7 recordings now say µV in channels.tsv and in the BrainVision headers. Before, the unit was `n/a`, which MNE reads as volts (values 10^6 too large). Evidence: the article (Nat Med 2026, PMC13472876) records with a Medtronic Percept neurostimulator in BrainSense Streaming mode (250 Hz), whose time-domain exports are in µV; the release's `mat_to_fif.py` writes the values unscaled; robust SD 3.7-15.5 µV. TRIGGER stays n/a. Confidence: medium. Sample values (.eeg) are unchanged.
+
+## Identifier-screen notes (added 2026-11-26)
+
+- Editor and interpreter debris of the code release (`__pycache__/` and `*.pyc` files, `.idea/` project folders; 60 files under `sourcedata/zenodo-19371521/`) was removed from this copy; it held no data and is not needed to run the code.
+- NEMAR's identifier screen reports 2 `json-identifier-key` findings in third-party software bundled with the code release; neither concerns a participant: `.../src/gramm-master/paper/codemeta.json` `author[0].email` is the public contact of the author of the open-source gramm plotting toolbox, and `.../src/pycnbi/shimmer/resources/jsonlab/jsonlab/examples/example1.json` `address` is the fictitious "John Smith, 21 2nd Street, New York" sample record shipped with the jsonlab library. Both files are kept unchanged.
