@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Subthalamic LFP from a sensing DBS device: decoder example recordings",
-  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system (250 Hz). The data are the example recordings shipped with the decoder from the code-and-data release of a study on activity-dependent adaptive deep brain stimulation for gait. They include participant P3 for L-DOPA (medication-state) classification and participant P4 for locomotor-activity classification in MED-ON and MED-OFF states, with a label (trigger) channel summarised in events files.",
-  "methods_description": "Bilateral STN LFPs were recorded at 250 Hz from a sensing DBS neurostimulator (Medtronic Percept, BrainSense Streaming mode). Original .fif recordings were converted to BrainVision format with values unchanged, with a TRIGGER label channel kept and summarised as constant segments in events.tsv. The recordings comprise 7 files totalling 2.08 h.",
+  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system (250 Hz). The seven recordings (about 2.08 h) are the example data shipped with the authors' decoder for L-DOPA medication-state classification (P3) and locomotor-activity classification (P4, MED-ON and MED-OFF). They come from the code-and-data release accompanying a study on activity-dependent adaptive deep brain stimulation for gait.",
+  "methods_description": "Bilateral STN LFPs were recorded at 250 Hz with a sensing-capable neurostimulator (Medtronic Percept, BrainSense Streaming). The original .fif recordings were converted to BrainVision format with values unchanged, and a TRIGGER label channel was summarised in events.tsv. Recordings cover MED-ON and MED-OFF states and a test set for pseudo-online decoding.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -157,9 +157,7 @@
       "term": "subthalamic nucleus"
     },
     {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+      "term": "adaptive deep brain stimulation"
     },
     {
       "term": "Parkinson Disease",
@@ -167,10 +165,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "adaptive deep brain stimulation"
+      "term": "gait"
     },
     {
-      "term": "gait"
+      "term": "decoder"
     },
     {
       "term": "levodopa"
@@ -236,13 +234,11 @@
     ".mat",
     ".matlab",
     ".md",
-    ".name",
     ".pdf",
     ".pkl",
     ".png",
     ".properties",
     ".py",
-    ".pyc",
     ".rtf",
     ".tsv",
     ".txt",
@@ -254,5 +250,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "771a1b556d9b060b69af5c8472acd37971fe29c8e66f50a07990fdcd5200cbd4"
+  "source_hash": "374ff06b4fc9a6140f9ff58419ac15803e0673704948ccbf8f95d4022de2784c"
 }
