@@ -1,3 +1,11 @@
+1.0.4 2026-12-02
+  - Enrichment: Name 'Subthalamic LFP from a sensing DBS device: decoder example recordings' -> author title.
+  - Enrichment: SourceDatasets DOI bare.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3 2026-11-26
   - Privacy hygiene: removed 60 tooling-debris files of the code release (`__pycache__/`, `*.pyc`, `.idea/`) under `sourcedata/zenodo-19371521/`; README notes that the 2 identifier-screen JSON keys are third-party library metadata (gramm author contact email, jsonlab fictitious example address), not participant data. No data changed.
 

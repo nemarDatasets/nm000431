@@ -6,6 +6,11 @@ improves gait in Parkinson's disease" (Nature Medicine 2026). These are the exam
 (release 2_CODE/DECODER/README.md): P3 = example participant for L-DOPA (medication-state) classification; P4 = example
 participant for locomotor-activity classification, MED-ON and MED-OFF recordings.
 
+
+## Citation and contact
+
+Stefano Scafa, Valeria de Seta, Ruijia Wang, Paula Sánchez López, Andrea Sánchez López, Camille Varescon, Icare Sakr, Nadia Bérard, Lea Bole-Feysot, Céline Deschenaux, Ian Enderli, Yohann Thenaisie, Morgane Burri, Frédéric Merlos, Vanessa Fleury, Ettore Accolla, Benoit Wicki, Andria Tziakouri, Cécile Hübsch, Mayte Castro Jiménez, Julien F. Bally, Alessandro Puiatti, Kyuhwa Lee, Henri Lorach, Antoine Collomb-Clerc, Jocelyne Bloch, Eduardo M. Moraud. "Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa, de Seta et al., 2026)". https://zenodo.org/records/19371521. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 - Zenodo: Stefano Scafa, Valeria de Seta, Ruijia Wang, Paula Sánchez López et al. doi:10.5281/zenodo.19371521 (2026-04-01). License CC-BY-4.0.
 - The single release zip (1.7 GB, md5 verified) is mostly analysis code, a packed conda environment and processed results
@@ -44,3 +49,12 @@ DBS channels of 7 recordings now say µV in channels.tsv and in the BrainVision 
 
 - Editor and interpreter debris of the code release (`__pycache__/` and `*.pyc` files, `.idea/` project folders; 60 files under `sourcedata/zenodo-19371521/`) was removed from this copy; it held no data and is not needed to run the code.
 - NEMAR's identifier screen reports 2 `json-identifier-key` findings in third-party software bundled with the code release; neither concerns a participant: `.../src/gramm-master/paper/codemeta.json` `author[0].email` is the public contact of the author of the open-source gramm plotting toolbox, and `.../src/pycnbi/shimmer/resources/jsonlab/jsonlab/examples/example1.json` `address` is the fictitious "John Smith, 21 2nd Street, New York" sample record shipped with the jsonlab library. Both files are kept unchanged.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: All experiments were approved by the Ethical Committee of the Canton de Vaud, Switzerland (ref PB_2017-00064). Informed consent was obtained before each recording..
+
+## At a glance
+
+- 2 participant(s); task(s): decoder (conversion is signal-identical; details in Conversion below).
