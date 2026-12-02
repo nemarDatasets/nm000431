@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Subthalamic LFP from a sensing DBS device: decoder example recordings",
-  "description": "Continuous subthalamic nucleus local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system (250 Hz). The seven recordings (about 2.08 h) are the example data shipped with the authors' decoder for L-DOPA medication-state classification (P3) and locomotor-activity classification (P4, MED-ON and MED-OFF). They come from the code-and-data release accompanying a study on activity-dependent adaptive deep brain stimulation for gait.",
-  "methods_description": "Bilateral STN LFPs were recorded at 250 Hz with a sensing-capable neurostimulator (Medtronic Percept, BrainSense Streaming). The original .fif recordings were converted to BrainVision format with values unchanged, and a TRIGGER label channel was summarised in events.tsv. Recordings cover MED-ON and MED-OFF states and a test set for pseudo-online decoding.",
+  "title": "Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa, de Seta et al., 2026)",
+  "description": "Continuous subthalamic nucleus local field potentials recorded at 250 Hz from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The recordings are the example data shipped with the decoder from the study on activity-dependent adaptive deep brain stimulation for gait. They include medication-state (L-DOPA) classification data and locomotor-activity classification data recorded MED-ON and MED-OFF. This is a signal-identical BIDS conversion of the Zenodo release.",
+  "methods_description": "STN LFPs were recorded bilaterally with a sensing DBS neurostimulator (Medtronic Percept, BrainSense Streaming) at 250 Hz. The continuous .fif recordings were converted to BrainVision format with values unchanged. A TRIGGER label channel is summarised in events.tsv. Recordings cover MED-ON and MED-OFF states and a test set for pseudo-online decoding.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -165,10 +165,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
-      "term": "gait"
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "decoder"
+      "term": "gait"
     },
     {
       "term": "levodopa"
@@ -250,5 +252,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "374ff06b4fc9a6140f9ff58419ac15803e0673704948ccbf8f95d4022de2784c"
+  "source_hash": "246652237f422ef806d2843a81282088d9c8ab03dad9f3f68ee7f9b23544151e"
 }
