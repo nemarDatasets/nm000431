@@ -1,1 +1,19 @@
-/annex/objects/SHA256E-s517--ec1fc7e7f67f68ffd2606b702c295c622441c160a12fab54e47465b9975cd67e.vhdr
+Brain Vision Data Exchange Header File Version 1.0
+; b3w10_convert_adbs.py: Zenodo 19371521 ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/ON/fif/dataFile_2.fif
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-P4_task-decoder_acq-medon_run-2_ieeg.eeg
+MarkerFile=sub-P4_task-decoder_acq-medon_run-2_ieeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=3
+SamplingInterval=4000.0
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=LEFT,,1.0,µV
+Ch2=RIGHT,,1.0,µV
+Ch3=TRIGGER,,1.0,n/a
