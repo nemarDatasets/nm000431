@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease",
-  "description": "Continuous subthalamic nucleus (STN) local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The data are the decoder example recordings from the study on activity-dependent adaptive deep brain stimulation for gait: one participant for L-DOPA (medication-state) classification and one for locomotor-activity classification in MED-ON and MED-OFF states. This is a BIDS-iEEG conversion of the Zenodo release.",
-  "methods_description": "STN LFPs were recorded at 250 Hz with a Medtronic Percept neurostimulator in BrainSense Streaming mode, with left and right hemisphere channels and a trigger label channel. The original .fif recordings were converted to BIDS-iEEG BrainVision format with signal values unchanged.",
+  "description": "Continuous subthalamic nucleus (STN) local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The data are the decoder example recordings from a study of activity-dependent adaptive DBS for gait. They include L-DOPA medication-state classification (P3) and locomotor-activity classification in MED-ON and MED-OFF states (P4). This is a BIDS-iEEG conversion of the Zenodo release.",
+  "methods_description": "Bilateral STN LFPs were recorded at 250 Hz with a sensing DBS neurostimulator (Medtronic Percept, BrainSense Streaming). Seven recordings from two participants include a trigger channel carrying state labels. Original .fif files were converted to BrainVision iEEG format with BIDS events derived from constant segments of the trigger channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -151,14 +151,14 @@
   },
   "keywords": [
     {
-      "term": "Parkinson Disease",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
-    },
-    {
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "Parkinson Disease",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
     },
     {
       "term": "Subthalamic Nucleus",
@@ -166,15 +166,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "Gait",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
-    },
-    {
       "term": "local field potential"
     },
     {
       "term": "adaptive deep brain stimulation"
+    },
+    {
+      "term": "gait"
     },
     {
       "term": "iEEG"
@@ -256,5 +254,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "d59cbde905e819925afdf3cc08bded2720cb42cc8c7e7ffb7f386f51fae26c04"
+  "source_hash": "c1b7cc410c0c020dd10eaf891c37b297322d803699b3ab19fc15236bb2e3d2a9"
 }
