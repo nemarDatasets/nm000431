@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa, de Seta et al., 2026)",
-  "description": "Continuous subthalamic nucleus local field potentials recorded at 250 Hz from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The recordings are the example data shipped with the decoder from the study on activity-dependent adaptive deep brain stimulation for gait. They include medication-state (L-DOPA) classification data and locomotor-activity classification data recorded MED-ON and MED-OFF. This is a signal-identical BIDS conversion of the Zenodo release.",
-  "methods_description": "STN LFPs were recorded bilaterally with a sensing DBS neurostimulator (Medtronic Percept, BrainSense Streaming) at 250 Hz. The continuous .fif recordings were converted to BrainVision format with values unchanged. A TRIGGER label channel is summarised in events.tsv. Recordings cover MED-ON and MED-OFF states and a test set for pseudo-online decoding.",
+  "title": "Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease",
+  "description": "Continuous subthalamic nucleus (STN) local field potential recordings from two people with Parkinson's disease implanted with a sensing deep brain stimulation system. The data are the decoder example recordings from the study on activity-dependent adaptive deep brain stimulation for gait: one participant for L-DOPA (medication-state) classification and one for locomotor-activity classification in MED-ON and MED-OFF states. This is a BIDS-iEEG conversion of the Zenodo release.",
+  "methods_description": "STN LFPs were recorded at 250 Hz with a Medtronic Percept neurostimulator in BrainSense Streaming mode, with left and right hemisphere channels and a trigger label channel. The original .fif recordings were converted to BIDS-iEEG BrainVision format with signal values unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -151,15 +151,6 @@
   },
   "keywords": [
     {
-      "term": "local field potential"
-    },
-    {
-      "term": "subthalamic nucleus"
-    },
-    {
-      "term": "adaptive deep brain stimulation"
-    },
-    {
       "term": "Parkinson Disease",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D010300"
@@ -170,10 +161,23 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "gait"
+      "term": "Subthalamic Nucleus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020531"
     },
     {
-      "term": "levodopa"
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "adaptive deep brain stimulation"
+    },
+    {
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -252,5 +256,5 @@
     ".xyz",
     ".yml"
   ],
-  "source_hash": "246652237f422ef806d2843a81282088d9c8ab03dad9f3f68ee7f9b23544151e"
+  "source_hash": "d59cbde905e819925afdf3cc08bded2720cb42cc8c7e7ffb7f386f51fae26c04"
 }
