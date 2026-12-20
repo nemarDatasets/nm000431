@@ -16,7 +16,7 @@ Stefano Scafa, Valeria de Seta, Ruijia Wang, Paula Sánchez López, Andrea Sánc
 - The single release zip (1.7 GB, md5 verified) is mostly analysis code, a packed conda environment and processed results
   (PSDs per state, decoder outputs, gait metrics). Only the continuous recordings (.fif) are converted here; the .fif files,
   the label legends (Triggerdef) and the decoder README are in `sourcedata/zenodo-19371521/` with their release paths.
-  The rest of the release is not mirrored (code and derived figure data; see Zenodo).
+  In addition to the continuous `.fif` recordings, `sourcedata/zenodo-19371521/` retains the full `1,964`-file upstream Zenodo 19371521 `ActivityDependentDBS_DATA_CODE/` tree (`1_DATA_and_SCRIPTS/`, `2_CODE/`, `README.rtf`, and `_repository_metadata/manifest.tsv`, excluding only the 60 IDE/bytecode debris files removed in v1.0.3). All upstream Zenodo files are released under `CC-BY-4.0` (bundled third-party libraries such as `gramm` and `jsonlab` retain their original open-source licenses/headers in `sourcedata/`); retained figures and documents contain only group/example decoder plots and documentation with no participant names, dates, or direct identifiers.
 - Duplicates removed: 4 .fif files under 1_DATA_and_SCRIPTS/FIG5_Therapy_implementation are byte-identical to the decoder copies.
 
 ## Contents
@@ -65,4 +65,4 @@ DBS channels of 7 recordings now say µV in channels.tsv and in the BrainVision 
 - `sub-P3/ieeg/` and `sub-P4/ieeg/`: 7 BrainVision iEEG recordings (`*_task-decoder_*_ieeg.eeg/.vhdr/.vmrk`, 2 channels per recording for `sub-P3`, 3 channels per recording for `sub-P4`, sampled at 250 Hz) with matching `*_ieeg.json`, `*_channels.tsv`, `*_events.tsv`, `*_space-Other_electrodes.tsv`, and `*_space-Other_coordsystem.json`.
 - `sourcedata/zenodo-19371521/`: 1964 preserved upstream source files from Zenodo record 19371521 (`ActivityDependentDBS_DATA_CODE/` and `_repository_metadata/manifest.tsv`).
 - `code/`: BIDS conversion scripts (`convert_adbs.py`, `adbs_common.py`, `bids_common.py`) and `conversion_report.json`.
-- `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `qc_metrics.tsv`, `index.json`).
+- `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
