@@ -1,4 +1,4 @@
-# Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa, de Seta et al., 2026)
+# Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease
 
 Continuous subthalamic nucleus (STN) local field potentials from two people with Parkinson's disease implanted with a
 sensing deep brain stimulation system, from the code-and-data release of "Activity-dependent adaptive deep brain stimulation
@@ -20,7 +20,7 @@ Stefano Scafa, Valeria de Seta, Ruijia Wang, Paula Sánchez López, Andrea Sánc
 - Duplicates removed: 4 .fif files under 1_DATA_and_SCRIPTS/FIG5_Therapy_implementation are byte-identical to the decoder copies.
 
 ## Contents
-- 7 recordings, 2.08 h, 250 Hz. Channels LEFT / RIGHT = STN LFP per hemisphere (type DBS), TRIGGER = label
+- 7 recordings across 2 participants (`sub-P3`: 3 recordings with 2 channels each; `sub-P4`: 4 recordings with 3 channels each), 2.08 h total at 250 Hz (250.0 Hz). Channels LEFT / RIGHT = STN LFP per hemisphere (type DBS), TRIGGER = label
   channel (TRIG). Values unchanged from the .fif; the .fif marks them as volts but their magnitude (median |x| about 3-8)
   indicates another unit (likely µV), so `units` = n/a.
 - `acq-medoff` / `acq-medon` (P3, P4) from the release file/folder names; `acq-testset` = P3 test recording for the pseudo-online decoding
@@ -52,9 +52,17 @@ DBS channels of 7 recordings now say µV in channels.tsv and in the BrainVision 
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0, matching Zenodo record 19371521 (https://doi.org/10.5281/zenodo.19371521, license `CC-BY-4.0`).
 - Ethics approvals recorded in dataset_description.json: All experiments were approved by the Ethical Committee of the Canton de Vaud, Switzerland (ref PB_2017-00064). Informed consent was obtained before each recording..
 
 ## At a glance
 
-- 2 participant(s); task(s): decoder (conversion is signal-identical; details in Conversion below).
+- 2 participant(s); task(s): decoder (signal-identical BIDS-iEEG conversion; details in Source and Contents above).
+
+## Directory layout
+
+- Root files: `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `space-Other_electrodes.json`, `task-decoder_events.json`.
+- `sub-P3/ieeg/` and `sub-P4/ieeg/`: 7 BrainVision iEEG recordings (`*_task-decoder_*_ieeg.eeg/.vhdr/.vmrk`, 2 channels per recording for `sub-P3`, 3 channels per recording for `sub-P4`, sampled at 250 Hz) with matching `*_ieeg.json`, `*_channels.tsv`, `*_events.tsv`, `*_space-Other_electrodes.tsv`, and `*_space-Other_coordsystem.json`.
+- `sourcedata/zenodo-19371521/`: 1964 preserved upstream source files from Zenodo record 19371521 (`ActivityDependentDBS_DATA_CODE/` and `_repository_metadata/manifest.tsv`).
+- `code/`: BIDS conversion scripts (`convert_adbs.py`, `adbs_common.py`, `bids_common.py`) and `conversion_report.json`.
+- `derivatives/neuralreport/`: 4-file NeuralReport quality-control summary (`report.html`, `summary.json`, `qc_metrics.tsv`, `index.json`).

@@ -4,11 +4,11 @@ files of the two example participants of the decoder (2_CODE/DECODER/Data/P3, P4
 1_DATA_and_SCRIPTS/FIG5_Therapy_implementation/DATA/P4/fif): channels LEFT/RIGHT (STN LFP from the sensing DBS device) and
 TRIGGER (state labels) at 250 Hz. Duplicates are removed by SHA-256. Signals are written unchanged in value; units decided from
 the magnitude (see report). The TRIGGER channel becomes a TRIG channel and an events.tsv of label changes.
-Usage: python b3w10_convert_adbs.py <zenodo dir> <bids root>"""
+Usage: python convert_adbs.py <zenodo dir> <bids root>"""
 import glob, hashlib, json, os, re, shutil, sys
 import numpy as np, mne
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from b3w10_common import write_run, wtsv, wjson, sha256_file
+from adbs_common import write_run, wtsv, wjson, sha256_file
 
 mne.set_log_level("ERROR")
 SRC, OUT = sys.argv[1], sys.argv[2]
@@ -58,7 +58,7 @@ for p in fifs:
         "Manufacturer": "n/a",
     }, ch_extra=[{"description": f"STN LFP {n.lower()} hemisphere (fif channel {n}; {unote})", "group": n} for n in [names[i] for i in sig]] +
                 [{"description": "activity label channel (fif stim channel TRIGGER), values unchanged", "group": "n/a"} for _ in trg],
-        comment=f"b3w10_convert_adbs.py: Zenodo 19371521 {rel}")
+        comment=f"convert_adbs.py: Zenodo 19371521 {rel}")
     ev = []
     if trg:
         t = data[trg[0]]
@@ -81,7 +81,7 @@ for sub, rows in scans.items():
     wtsv(os.path.join(OUT, sub, f"{sub}_scans.tsv"), ["filename", "acq_time"], sorted(rows))
 shutil.copytree(os.path.join(SRC, "_repository_metadata"), os.path.join(SD, "_repository_metadata"), dirs_exist_ok=True)
 os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
-for fn in (__file__, "b3w10_common.py", "b3w3_common.py"):
+for fn in (__file__, "adbs_common.py", "bids_common.py"):
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), os.path.basename(fn)), os.path.join(OUT, "code", os.path.basename(fn)))
 json.dump(report, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=1, default=str)
 print(json.dumps({"runs": len(report["runs"]), "dups": len(report["duplicates"]), "hours": sum(r["duration_s"] for r in report["runs"]) / 3600, "files": report["files"][:40]}, indent=1))
