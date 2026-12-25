@@ -1,3 +1,5 @@
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 # Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease
 
 Continuous subthalamic nucleus (STN) local field potentials from two people with Parkinson's disease implanted with a

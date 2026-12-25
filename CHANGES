@@ -1,4 +1,5 @@
 1.0.5	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Aligned dataset_description.json Name and README.md H1 to exact upstream Zenodo 19371521 title.
 	- Added byte-exact official NEMAR CC-BY-4.0 LICENSE and removed contradictory placeholder license text in README.md.
 	- Removed source_id crosswalk column from participants.tsv and participants.json.

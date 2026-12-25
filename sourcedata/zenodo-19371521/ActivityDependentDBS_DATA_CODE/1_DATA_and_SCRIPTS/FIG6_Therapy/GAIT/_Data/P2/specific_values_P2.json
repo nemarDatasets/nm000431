@@ -1,4 +1,0 @@
-{
-    "parameters_to_plot": ["programm_DBS"],
-    "string_in_column_to_ignore": ["head", "fft"]
-}
