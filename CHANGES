@@ -1,3 +1,9 @@
+1.0.8	2026-12-26
+	- Limited the participant table and dictionary to the BIDS label and diagnosis. Removed two fields with no available values.
+	- Clarified the current release scope, earlier source materials and the distinction between BrainVision markers and trigger events.
+	- Restricted the converter to the seven decoder inputs from Zenodo 10.5281/zenodo.19371521 and added checks for the four Figure 5 copies and unexpected labels.
+	- Regenerated NeuralReport for all seven recordings and verified 472 trigger changes against the event tables.
+
 1.0.7	2026-12-26
 	- Identified the processed decoder examples from Zenodo 10.5281/zenodo.19371521 as a derivative and cited the approval for the feasibility trial.
 	- Documented the recording subset, exclusions, conversion files and quality report. Replaced source paths in the conversion report with aggregate duplicate accounting.
@@ -9,7 +15,7 @@
 	- Updated conversion provenance and regular Git attributes for the quality report.
 
 1.0.5	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Aligned dataset_description.json Name and README.md H1 to exact upstream Zenodo 19371521 title.
 	- Added byte-exact official NEMAR CC-BY-4.0 LICENSE and removed contradictory placeholder license text in README.md.
 	- Removed source_id crosswalk column from participants.tsv and participants.json.
@@ -17,22 +23,22 @@
 	- Documented exact per-recording channel counts (2 and 3 channels at 250 Hz), all 1964 sourcedata files, and complete BIDS Directory layout in README.md.
 
 1.0.4	2026-12-02
-  - Enrichment: Name 'Subthalamic LFP from a sensing DBS device: decoder example recordings' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+	- Enrichment: Name 'Subthalamic LFP from a sensing DBS device: decoder example recordings' -> author title.
+	- Enrichment: SourceDatasets DOI bare.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
 1.0.3	2026-11-26
-  - Privacy hygiene: removed 60 tooling-debris files of the code release (`__pycache__/`, `*.pyc`, `.idea/`) under `sourcedata/zenodo-19371521/`; README notes that the 2 identifier-screen JSON keys are third-party library metadata (gramm author contact email, jsonlab fictitious example address), not participant data. No data changed.
+	- Privacy hygiene: removed 60 tooling-debris files of the code release (`__pycache__/`, `*.pyc`, `.idea/`) under `sourcedata/zenodo-19371521/`; README notes that the 2 identifier-screen JSON keys are third-party library metadata (gramm author contact email, jsonlab fictitious example address), not participant data. No data changed.
 
 1.0.2	2026-11-25
-  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Subthalamic LFP from a sensing DBS device: decoder example recordings'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
-  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+	- Replaced citation-slug dataset_description.json Name with concise human-readable title 'Subthalamic LFP from a sensing DBS device: decoder example recordings'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+	- Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
 
 1.0.1	2026-10-18
-  - Units: DBS channels of 7 recordings declared µV in channels.tsv and the .vhdr headers (were n/a); data unchanged (fix-20261018).
+	- Units: DBS channels of 7 recordings declared µV in channels.tsv and the .vhdr headers (were n/a); data unchanged (fix-20261018).
 
 1.0.0	2026-10-08
-  - BIDS conversion of the continuous recordings in Zenodo doi:10.5281/zenodo.19371521 for NEMAR.
+	- BIDS conversion of the continuous recordings in Zenodo doi:10.5281/zenodo.19371521 for NEMAR.

@@ -6,16 +6,16 @@ This BIDS iEEG derivative contains 7 continuous subthalamic local field potentia
 
 Scafa, de Seta and colleagues released the code and data on 1 April 2026 under CC BY 4.0 (CC-BY-4.0). The exact release is [Zenodo record 19371521](https://zenodo.org/records/19371521), DOI [10.5281/zenodo.19371521](https://doi.org/10.5281/zenodo.19371521). Please cite the dataset and the [Nature Medicine article](https://doi.org/10.1038/s41591-026-04432-4).
 
-The conversion used the seven distinct FIF recordings in the decoder data directory of ActivityDependentDBS_DATA_CODE.zip. The Figure 5 analysis directory repeats four of those recordings. Each appears once here. This release excludes the source archive, native FIF copies, upstream analysis and decoder software, third-party libraries, figures, spreadsheets, documents and upstream derived analyses. These materials remain available through Zenodo. There is no sourcedata directory in the current tree.
+The conversion used the seven distinct FIF recordings in the decoder data directory of ActivityDependentDBS_DATA_CODE.zip. The Figure 5 analysis directory repeats four of those recordings. Each appears once here. This release excludes the source archive, native FIF copies, upstream analysis and decoder software, third-party libraries, figures, spreadsheets, documents and upstream derived analyses. These materials remain available through Zenodo. The current tree contains no sourcedata directory. Earlier commits retain additional source materials and an earlier participant table. The current participant table contains only a BIDS label and diagnosis. Age and sex were unavailable in the conversion.
 
 ## Recordings and labels
 
 The task label `decoder` follows the upstream decoder documentation. Each BrainVision recording has a binary signal file, header and marker file, with recording metadata, a channel table and an event table. Each participant has a scan table and electrode and coordinate metadata. Contact coordinates are unavailable.
 
-- `sub-P3` has three medication-state recordings, each with 2 channels, a right STN channel and TRIGGER. The training recordings use `acq-medoff` and `acq-medon` for medication off and on. The unlabeled pseudo-online test recording uses `acq-testset` and has a header-only event table.
-- `sub-P4` has four locomotor-activity recordings, each with 3 channels, left and right STN channels and TRIGGER. The same medication labels distinguish the two conditions. Run numbers follow the source file numbers, 2 and 3 on medication and 7 and 8 off medication.
+- The medication decoder has three medication-state recordings, each with 2 channels, a right STN channel and TRIGGER. The training recordings use `acq-medoff` and `acq-medon` for medication off and on. The unlabeled pseudo-online test recording uses `acq-testset` and has a header-only event table.
+- The locomotor decoder has four locomotor-activity recordings, each with 3 channels, left and right STN channels and TRIGGER. The same medication labels distinguish the two conditions. Run numbers follow the source file numbers, 2 and 3 on medication and 7 and 8 off medication.
 
-Event rows mark changes in TRIGGER. The value column preserves the numeric level, including returns to zero. In the medication training examples, nonzero markers are 1 in the off file and 2 in the on file. The locomotor files contain nonzero codes 1, 3 and 7. The release supplies multiple trigger definitions, so the numeric markers are retained without assigning a unique behavioral interpretation. Durations measure time at a marker level.
+The BrainVision marker files contain only the start of each recording. The events.tsv tables contain 472 changes in TRIGGER across the seven recordings. The value column preserves the numeric level, including returns to zero. In the medication training examples, nonzero markers are 1 in the off file and 2 in the on file. The locomotor files contain nonzero codes 1, 3 and 7. The release supplies multiple trigger definitions, so the numeric markers are retained without assigning a unique behavioral interpretation. Durations measure time at a marker level.
 
 ## Acquisition and units
 
@@ -23,7 +23,7 @@ The article describes Medtronic Percept BrainSense Streaming with one bipolar co
 
 ## Conversion and quality control
 
-The four files in `code/` are the BIDS converter `convert_adbs.py`, its helpers `adbs_common.py` and `bids_common.py`, and `conversion_report.json`. The report lists sample counts, numerical conversion checks and the count of duplicate recordings. The scripts require the extracted Zenodo release. The four files in `derivatives/neuralreport/` provide the HTML quality report, its JSON summary, dataset description and README for all seven recordings.
+The four files in `code/` are the BIDS converter `convert_adbs.py`, its helpers `adbs_common.py` and `bids_common.py`, and `conversion_report.json`. The report lists sample counts, numerical conversion checks and the count of duplicate recordings. The converter reads the extracted Zenodo release. It checks the decoder inputs and counts duplicate copies in the Figure 5 analysis directory. It writes recording files, sidecars, event and scan tables, and a conversion report. Dataset and participant metadata and electrode tables are curated separately. The four files in `derivatives/neuralreport/` provide the HTML quality report, its JSON summary, dataset description and README for all seven recordings.
 
 ## Ethics
 

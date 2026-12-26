@@ -2,13 +2,6 @@
   "participant_id": {
     "Description": "Unique BIDS label for a participant in the decoder examples."
   },
-  "age": {
-    "Description": "Age at recording, unavailable for this conversion.",
-    "Units": "year"
-  },
-  "sex": {
-    "Description": "Sex, unavailable for this conversion."
-  },
   "diagnosis": {
     "Description": "Clinical diagnosis of the study cohort."
   }

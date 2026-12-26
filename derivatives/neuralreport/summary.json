@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T12:50:46+00:00",
+  "generated_at": "2026-12-26T13:47:49+00:00",
   "dataset_id": "nm000431",
   "dataset_title": "Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease",
   "modality": "ieeg",
@@ -207,7 +207,7 @@
       "study": "NemarBidsIeeg",
       "task": "Other",
       "device": "iEEG",
-      "report": "nemarbidsieeg/nemarbidsieeg_light_20261226T125004Z_validation.html",
+      "report": "nemarbidsieeg/nemarbidsieeg_light_20261226T134743Z_validation.html",
       "snapshot_key": "nemarbidsieeg_light",
       "figures": {},
       "primary": null,
@@ -225,36 +225,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "0caf8feb6293720a",
+      "cache_root": "8a63cdc52e7741e5",
       "complete": true
     },
-    "generated_at": "2026-12-26T12:50:04+00:00",
-    "invocation_id": "ec657b5a9bdd4d4cb89054f6e89eec3b",
+    "generated_at": "2026-12-26T13:47:43+00:00",
+    "invocation_id": "14b580b11b40455ea011a4e902a4ef24",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0004792064428329468,
-        "overview": 0.0013811290264129639,
-        "data_volume": 0.0035257339477539062,
-        "study_overview": 14.034905761480331,
-        "sensor3d": 0.0014722049236297607,
-        "events": 0.04441830515861511,
-        "evoked": 3.248453140258789e-05,
-        "decoding": 7.3909759521484375e-06,
-        "drop_grid": 2.893805503845215e-05,
-        "encoding": 2.7745962142944336e-05,
-        "connectivity": 1.3396143913269043e-05,
-        "config": 0.2537754476070404,
-        "runtime": 0.0003576725721359253
+        "verdict": 0.0003627687692642212,
+        "overview": 0.0009601414203643799,
+        "data_volume": 0.002837821841239929,
+        "study_overview": 0.3484753519296646,
+        "sensor3d": 0.00012321770191192627,
+        "events": 0.010322198271751404,
+        "evoked": 3.0547380447387695e-06,
+        "decoding": 1.952052116394043e-06,
+        "drop_grid": 1.8030405044555664e-06,
+        "encoding": 1.2129545211791992e-05,
+        "connectivity": 1.817941665649414e-06,
+        "config": 0.005095764994621277,
+        "runtime": 0.00012256205081939697
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-26T12:50:04+00:00",
+      "recorded_at": "2026-12-26T13:47:43+00:00",
       "context": {
         "study": "NemarBidsIeeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "aca0b23ef8fc654f420a60fa776eef3d54909f73ee99af30ef9db40ca008236b"
       },
-      "total_s": 27.147167697548866,
-      "accounted_s": 16.698741376399994,
-      "overhead_s": 10.448426321148872,
+      "total_s": 0.7923108786344528,
+      "accounted_s": 0.6869182139635086,
+      "overhead_s": 0.10539266467094421,
       "phases": {
-        "events loading (Study.run)": 0.6920654028654099,
-        "events url map": 0.020317375659942627,
-        "figures build": 0.006289154291152954,
-        "verdict": 0.0009185224771499634,
-        "report + figures": 15.979150921106339
+        "events loading (Study.run)": 0.25113335251808167,
+        "events url map": 0.006475597620010376,
+        "figures build": 0.0017801225185394287,
+        "verdict": 0.00019815564155578613,
+        "report + figures": 0.42733098566532135
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261226T125004Z_validation.single.html"
+    "single_file_report": "nemarbidsieeg/nemarbidsieeg_light_20261226T134743Z_validation.single.html"
   },
   "failures": []
 }
