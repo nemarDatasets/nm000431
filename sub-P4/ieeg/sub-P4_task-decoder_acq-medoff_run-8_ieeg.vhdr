@@ -1,5 +1,5 @@
 Brain Vision Data Exchange Header File Version 1.0
-; b3w10_convert_adbs.py: Zenodo 19371521 ActivityDependentDBS_DATA_CODE/2_CODE/DECODER/Data/P4/OFF/fif/dataFile_8.fif
+; Converted from the decoder examples in Zenodo record 19371521.
 
 [Common Infos]
 Codepage=UTF-8

@@ -1,3 +1,8 @@
+1.0.6	2026-12-26
+	- Documented the decoder subset from DOI 10.5281/zenodo.19371521 and the exclusion of upstream scripts, figures, spreadsheets and other source materials.
+	- Clarified channel units, trigger semantics and participant metadata. Added device and bipolar reference details from the paper.
+	- Updated conversion provenance and regular Git attributes for the quality report.
+
 1.0.5	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Aligned dataset_description.json Name and README.md H1 to exact upstream Zenodo 19371521 title.

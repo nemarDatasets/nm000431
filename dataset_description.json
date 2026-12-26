@@ -34,7 +34,8 @@
   ],
   "HowToAcknowledge": "Cite Scafa S, de Seta V, et al. (2026) Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease. Nature Medicine; and the Zenodo record doi:10.5281/zenodo.19371521.",
   "ReferencesAndLinks": [
-    "https://doi.org/10.5281/zenodo.19371521"
+    "https://doi.org/10.5281/zenodo.19371521",
+    "https://doi.org/10.1038/s41591-026-04432-4"
   ],
   "Keywords": [
     "subthalamic nucleus",
@@ -49,7 +50,7 @@
     {
       "DOI": "10.5281/zenodo.19371521",
       "URL": "https://zenodo.org/records/19371521",
-      "Version": "Zenodo record 19371521 (published 2026-04-01)"
+      "Version": "19371521"
     }
   ],
   "GeneratedBy": [
@@ -61,5 +62,5 @@
   "EthicsApprovals": [
     "All experiments were approved by the Ethical Committee of the Canton de Vaud, Switzerland (ref PB_2017-00064). Informed consent was obtained before each recording."
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }

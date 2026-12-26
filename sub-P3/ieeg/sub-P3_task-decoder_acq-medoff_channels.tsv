@@ -1,3 +1,3 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-RIGHT	DBS	µV	n/a	n/a	250.0	n/a	RIGHT	good	n/a	STN LFP right hemisphere (fif channel RIGHT; fif values as stored (labelled V in the fif, magnitude median |x| = 6.98 suggests another unit))
-TRIGGER	TRIG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	activity label channel (fif stim channel TRIGGER), values unchanged
+RIGHT	DBS	µV	n/a	n/a	250.0	bipolar	RIGHT	good	n/a	Subthalamic local field potential, right hemisphere. See README.md for amplitude scaling.
+TRIGGER	TRIG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	Numeric decoder markers from the FIF stimulus channel.

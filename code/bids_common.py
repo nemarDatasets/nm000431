@@ -1,4 +1,4 @@
-"""Shared helpers for batch-3 W3 Dryad conversions (run inside batch processing)."""
+"""Shared helpers for BIDS conversion."""
 import csv, hashlib, json, os, re
 import numpy as np
 

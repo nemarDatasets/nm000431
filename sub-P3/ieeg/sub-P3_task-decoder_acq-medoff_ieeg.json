@@ -1,12 +1,12 @@
 {
   "TaskName": "decoder",
-  "TaskDescription": "Example recordings shipped with the authors' decoder (release 2_CODE/DECODER/README.md): P3 = example participant for L-DOPA (medication state) classification, P4 = example participant for locomotor-activity classification (MED-ON and MED-OFF files). The TRIGGER channel holds the class labels (label legends in the Triggerdef files, sourcedata).",
+  "TaskDescription": "Decoder example for L-DOPA medication state. TRIGGER contains numeric markers. See README.md for conditions and the unlabeled test set.",
   "PowerLineFrequency": 50,
   "SoftwareFilters": "n/a",
   "HardwareFilters": "n/a",
-  "iEEGReference": "n/a (sensing DBS device; bipolar sensing configuration not stated in the release files)",
+  "iEEGReference": "Bipolar sensing with one contact pair per recorded hemisphere. Contact numbers are unspecified for these examples.",
   "iEEGPlacementScheme": "Subthalamic nucleus DBS leads, LEFT / RIGHT hemisphere (channel names); Parkinson's disease",
-  "Manufacturer": "n/a",
+  "Manufacturer": "Medtronic",
   "SamplingFrequency": 250.0,
   "RecordingDuration": 1078.8,
   "RecordingType": "continuous",
@@ -16,5 +16,6 @@
   "EEGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 1
+  "TriggerChannelCount": 1,
+  "ManufacturersModelName": "Percept"
 }

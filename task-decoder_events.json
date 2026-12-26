@@ -4,14 +4,14 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Length of the segment",
+    "Description": "Time until the next change or the end of the recording, not the duration of a behavioral state.",
     "Units": "s"
   },
   "trial_type": {
     "Description": "Always 'label'"
   },
   "value": {
-    "Description": "TRIGGER value in the segment; legends in sourcedata/zenodo-19371521/.../Triggerdef/*.txt (0 = no label)"
+    "Description": "Numeric TRIGGER level after each change. Zero denotes the return to baseline. Codes depend on the decoder task, as described in README.md."
   },
   "sample": {
     "Description": "0-based first sample of the segment"

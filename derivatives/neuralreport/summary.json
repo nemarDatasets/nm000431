@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-11T21:26:16+00:00",
   "dataset_id": "s05_nm000431",
-  "dataset_title": "Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa, de Seta et al., 2026)",
+  "dataset_title": "Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease",
   "modality": "ieeg",
   "wrapper_class": "NemarBidsIeeg",
   "tier": "light",
@@ -214,7 +214,7 @@
       "primary_kind": null,
       "spatial": null,
       "tier": "light",
-      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_description": "Up to three participants",
       "tier_query": "subject_index < 3",
       "projection": null,
       "task_name": null

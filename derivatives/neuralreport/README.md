@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Subthalamic LFP from a sensing DBS device: decoder example recordings (Scafa, de Seta et al., 2026)`.
+Automated signal quality and feasibility summary for `Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease`.
 
 - **QC Status**: PASSED
 - **Modality**: IEEG
