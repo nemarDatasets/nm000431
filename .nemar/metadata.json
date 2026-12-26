@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease",
-  "description": "A BIDS iEEG derivative containing seven continuous subthalamic nucleus local field potential recordings from two participants with Parkinson's disease. The recordings are decoder examples from a feasibility trial of activity-dependent adaptive deep brain stimulation for gait. They were sampled at 250 Hz and total about 2.08 hours, with medication on/off and locomotor-activity conditions marked by trigger events.",
-  "methods_description": "Recordings were acquired with Medtronic Percept BrainSense Streaming using one bipolar contact pair per hemisphere. Continuous FIF recordings from the Zenodo release were converted to BrainVision BIDS-iEEG format with 32-bit float samples. No amplitude scaling was applied, and the LFP unit is unknown (n/a). Trigger changes are stored as events.",
+  "description": "A BIDS iEEG derivative of continuous subthalamic nucleus local field potential recordings from two participants with Parkinson's disease, taken from the feasibility trial of activity-dependent adaptive deep brain stimulation. It contains seven recordings (about 2.08 hours at 250 Hz) used as medication-state and locomotor-activity decoder examples. Recordings were converted from the Zenodo release to BrainVision format with event tables derived from the TRIGGER channel.",
+  "methods_description": "Subthalamic LFPs were recorded with Medtronic Percept BrainSense Streaming using one bipolar contact pair per hemisphere, sampled at 250 Hz. The source FIF files were converted to BIDS-iEEG BrainVision format with 32-bit floating point samples. Events were derived from changes in the TRIGGER channel. No amplitude scaling was applied, so the LFP unit is unknown.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -203,6 +203,9 @@
   "modalities": [
     "ieeg"
   ],
+  "sizes": [
+    "14.85 MB (22 files)"
+  ],
   "formats": [
     ".eeg",
     ".html",
@@ -214,8 +217,5 @@
     ".vmrk",
     ".yml"
   ],
-  "sizes": [
-    "14.85 MB (22 files)"
-  ],
-  "source_hash": "02d4d1d178ca709077139d20255f82bfd01024e911d4525fc816d4bbc45d9e05"
+  "source_hash": "dc91ba6be249562b2697de5333e131407182eb648361fd39856934cc3944446c"
 }
