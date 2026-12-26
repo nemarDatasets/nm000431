@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease",
-  "description": "This BIDS iEEG dataset contains seven continuous subthalamic nucleus local field potential recordings from two participants with Parkinson's disease, sampled at 250 Hz (about 2.08 hours in total). The recordings are the decoder examples from a study of activity-dependent adaptive deep brain stimulation for improving gait. They include medication-off and medication-on training recordings, an unlabeled pseudo-online test recording, and locomotor-activity recordings, all with trigger event markers.",
-  "methods_description": "Recordings were acquired with Medtronic Percept BrainSense Streaming using one bipolar contact pair per recorded hemisphere. Signals were converted from continuous FIF files to BrainVision format as 32-bit floats at 250 Hz. A TRIGGER channel supplies event markers that encode changes in level.",
+  "description": "This BIDS iEEG derivative contains 7 continuous subthalamic local field potential recordings from 2 participants with Parkinson’s disease. The decoder examples cover 2 of the 4 participants enrolled in the feasibility trial (part 2). The upstream decoder README describes the input as processed data with aligned labels. The larger characterization cohort in part 1 is outside this subset. The signals were acquired and deposited at 250 Hz. The seven recordings total 7,504.716 seconds (2.0846 hours).",
+  "methods_description": "Medtronic Percept bipolar recordings were converted from processed FIF decoder examples to BrainVision at 250 Hz without rescaling. The physical amplitude unit is unknown. Six recordings contain trigger changes and the test recording has a constant zero trigger.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Stefano Scafa": {
       "orcid": "0009-0003-0707-7158"
@@ -200,9 +200,6 @@
   "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
-  ],
-  "sizes": [
-    "14.85 MB (22 files)"
   ],
   "formats": [
     ".eeg",

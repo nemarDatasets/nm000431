@@ -1,12 +1,12 @@
 # Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease
 
-This BIDS iEEG dataset contains 7 continuous subthalamic local field potential recordings from 2 participants with Parkinson’s disease. It covers the decoder examples from the study, a subset of the study cohort. The signals were acquired and deposited at 250 Hz. The seven recordings total 7,504.716 seconds (2.0846 hours).
+This BIDS iEEG derivative contains 7 continuous subthalamic local field potential recordings from 2 participants with Parkinson’s disease. The decoder examples cover 2 of the 4 participants enrolled in the feasibility trial (part 2). The upstream decoder README describes the input as processed data with aligned labels. The larger characterization cohort in part 1 is outside this subset. The signals were acquired and deposited at 250 Hz. The seven recordings total 7,504.716 seconds (2.0846 hours).
 
 ## Source
 
 Scafa, de Seta and colleagues released the code and data on 1 April 2026 under CC BY 4.0 (CC-BY-4.0). The exact release is [Zenodo record 19371521](https://zenodo.org/records/19371521), DOI [10.5281/zenodo.19371521](https://doi.org/10.5281/zenodo.19371521). Please cite the dataset and the [Nature Medicine article](https://doi.org/10.1038/s41591-026-04432-4).
 
-The conversion used the seven distinct FIF recordings in the decoder data directory of ActivityDependentDBS_DATA_CODE.zip. Four additional FIF files in the Figure 5 analysis were byte duplicates and were counted once. This release excludes the source archive, native FIF copies, upstream analysis and decoder software, third-party libraries, figures, spreadsheets, documents and derived analyses. These materials remain available through Zenodo. There is no sourcedata directory in the current tree.
+The conversion used the seven distinct FIF recordings in the decoder data directory of ActivityDependentDBS_DATA_CODE.zip. The Figure 5 analysis directory repeats four of those recordings. Each appears once here. This release excludes the source archive, native FIF copies, upstream analysis and decoder software, third-party libraries, figures, spreadsheets, documents and upstream derived analyses. These materials remain available through Zenodo. There is no sourcedata directory in the current tree.
 
 ## Recordings and labels
 
@@ -19,14 +19,14 @@ Event rows mark changes in TRIGGER. The value column preserves the numeric level
 
 ## Acquisition and units
 
-The article describes Medtronic Percept BrainSense Streaming with one bipolar contact pair per recorded hemisphere. The conversion stores samples as 32-bit floating point values. The BrainVision headers and channel tables use µV for DBS channels and n/a for TRIGGER. The FIF metadata labeled the signals in volts. The µV interpretation was inferred from the device and signal magnitudes, without rescaling the stored numbers. Absolute amplitudes should be interpreted cautiously.
+The article describes Medtronic Percept BrainSense Streaming with one bipolar contact pair per recorded hemisphere. The conversion stores samples as 32-bit floating point values. The source script mat_to_fif.py copies LFP numbers into MNE EEG channels, which carry a default volt label. The script gives no physical calibration for those numbers. The BrainVision headers and channel tables therefore use n/a for the unknown LFP unit and the unitless TRIGGER codes. No amplitude scaling was applied. Use the stored values for relative comparisons and avoid interpreting them as absolute voltages.
 
 ## Conversion and quality control
 
-`code/` contains three conversion scripts and the original conversion report. The report describes the initial conversion, including its original unit designation, before the header and sidecar updates recorded in CHANGES. The scripts document the conversion process and require the upstream files. The quality summary in `derivatives/neuralreport/` covers all seven recordings.
+The four files in `code/` are the BIDS converter `convert_adbs.py`, its helpers `adbs_common.py` and `bids_common.py`, and `conversion_report.json`. The report lists sample counts, numerical conversion checks and the count of duplicate recordings. The scripts require the extracted Zenodo release. The four files in `derivatives/neuralreport/` provide the HTML quality report, its JSON summary, dataset description and README for all seven recordings.
 
 ## Ethics
 
-Scafa and colleagues, [Methods, Ethics](https://pmc.ncbi.nlm.nih.gov/articles/PMC13472876/), state:
+The decoder README identifies these examples as feasibility study data. Scafa and colleagues report the following in [Methods, Regulatory approval, part 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC13472876/).
 
-> All experiments were approved by the Ethical Committee of the Canton de Vaud, Switzerland (ref PB_2017-00064). Informed consent was obtained before each recording.
+> The study was approved by the Swiss Ethics Committee (BASEC 2024-D0066, protocol number 10001378, approved on 21 November 2024) and the Swiss regulatory agency (SNCTP 000006185, protocol number 102731544, approved on 23 December 2024) and conducted in accordance with the Declaration of Helsinki.

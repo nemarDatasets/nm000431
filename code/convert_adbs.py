@@ -2,8 +2,7 @@
 The release is a code+data zip; nearly all data are processed (PSDs, decoder outputs). The continuous signals are the MNE .fif
 files of the two example participants of the decoder (2_CODE/DECODER/Data/P3, P4; P4's are duplicated under
 1_DATA_and_SCRIPTS/FIG5_Therapy_implementation/DATA/P4/fif): channels LEFT/RIGHT (STN LFP from the sensing DBS device) and
-TRIGGER (state labels) at 250 Hz. Duplicates are removed by SHA-256. Signals are written unchanged in value; units decided from
-the magnitude (see report). The TRIGGER channel becomes a TRIG channel and an events.tsv of label changes.
+TRIGGER (state labels) at 250 Hz. Duplicates are removed by SHA-256. Signals are written unchanged in value; physical calibration is undocumented. The TRIGGER channel becomes a TRIG channel and an events.tsv of label changes.
 Usage: python convert_adbs.py <extracted archive root> <new output directory>"""
 import glob, hashlib, json, os, re, shutil, sys
 import numpy as np, mne
@@ -17,14 +16,14 @@ fifs = sorted((p for p in glob.glob(os.path.join(X_, "**", "*.fif"), recursive=T
 if not fifs:
     raise SystemExit("No decoder FIF files found")
 seen = {}
-report = {"runs": [], "duplicates": [], "files": []}
+report = {"runs": [], "duplicate_count": 0}
 scans = {}
 for p in fifs:
     h = sha256_file(p)
     rel = os.path.relpath(p, X_)
     if h in seen:
-        report["duplicates"].append({"file": rel, "same_as": seen[h]}); continue
-    seen[h] = rel
+        report["duplicate_count"] += 1; continue
+    seen[h] = True
     m = re.search(r"/(P\d+)/", "/" + rel)
     part = m.group(1)
     sub = f"sub-{part}"
@@ -39,10 +38,9 @@ for p in fifs:
     sig = [i for i, t in enumerate(types) if t != "stim"]
     trg = [i for i, t in enumerate(types) if t == "stim"]
     amp = float(np.median(np.abs(data[sig]))) if sig else 0.0
-    if amp < 1e-2:
-        Xs = data[sig] * 1e6; unit = "µV"; unote = "fif values in V x 1e6"
-    else:
-        Xs = data[sig]; unit = "µV"; unote = "inferred scale, see README.md"
+    Xs = data[sig]
+    unit = "n/a"
+    unote = "physical calibration unknown, values stored without rescaling"
     cols = [Xs[k] for k in range(len(sig))] + [data[i] for i in trg]
     X = np.stack(cols, axis=1)
     chn = [names[i] for i in sig] + [names[i] for i in trg]
@@ -51,11 +49,12 @@ for p in fifs:
     fs = float(raw.info["sfreq"])
     D = os.path.join(OUT, sub, "ieeg")
     r = write_run(D, stem, X, fs, chn, chu, cht, {
+        "Description": "Continuous decoder input with bipolar subthalamic LFP and a numeric trigger channel. LFP samples retain the source scale without an established physical unit.",
         "TaskName": "decoder",
         "TaskDescription": "Example recordings shipped with the authors' decoder (release 2_CODE/DECODER/README.md): P3 = example participant for L-DOPA (medication state) classification, P4 = example participant for locomotor-activity classification (MED-ON and MED-OFF files). TRIGGER contains numeric markers. The test set is unlabeled.",
         "PowerLineFrequency": 50, "SoftwareFilters": "n/a", "HardwareFilters": "n/a",
         "iEEGReference": "Bipolar sensing with one contact pair per recorded hemisphere. Contact numbers are unspecified for these examples.",
-        "iEEGPlacementScheme": "Subthalamic nucleus DBS leads, LEFT / RIGHT hemisphere (channel names); Parkinson's disease",
+        "iEEGPlacementScheme": "Deep brain stimulation leads in the subthalamic nucleus. Channel names indicate the recorded hemisphere.",
         "Manufacturer": "Medtronic", "ManufacturersModelName": "Percept",
     }, ch_extra=[{"description": f"STN LFP {n.lower()} hemisphere (fif channel {n}; {unote})", "group": n, "reference": "bipolar"} for n in [names[i] for i in sig]] +
                 [{"description": "activity label channel (fif stim channel TRIGGER), values unchanged", "group": "n/a"} for _ in trg],
@@ -68,7 +67,7 @@ for p in fifs:
             i1 = ch[k + 1] if k + 1 < len(ch) else len(t)
             ev.append([round(i0 / fs, 6), round((i1 - i0) / fs, 6), "label", float(t[i0]), int(i0)])
     wtsv(os.path.join(D, stem + "_events.tsv"), ["onset", "duration", "trial_type", "value", "sample"], ev)
-    r.update(stem=stem, file=rel, amp=amp, unit=unit, n_events=len(ev), labels=sorted({e[3] for e in ev}))
+    r.update(amp=amp, unit=unit, n_events=len(ev), labels=sorted({e[3] for e in ev}))
     report["runs"].append(r); scans.setdefault(sub, []).append([f"ieeg/{stem}_ieeg.vhdr", "n/a"])
     print(stem, json.dumps({k: r[k] for k in ("n_samples", "duration_s", "roundtrip_ok", "amp", "unit", "n_events", "labels")}), flush=True)
 for sub, rows in scans.items():
@@ -77,5 +76,5 @@ os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
 for fn in (__file__, "adbs_common.py", "bids_common.py"):
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), os.path.basename(fn)), os.path.join(OUT, "code", os.path.basename(fn)))
 json.dump(report, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=1, default=str)
-print(json.dumps({"runs": len(report["runs"]), "dups": len(report["duplicates"]), "hours": sum(r["duration_s"] for r in report["runs"]) / 3600, "files": report["files"][:40]}, indent=1))
+print(json.dumps({"runs": len(report["runs"]), "dups": report["duplicate_count"], "hours": sum(r["duration_s"] for r in report["runs"]) / 3600}, indent=1))
 print("CONVERT_DONE")

@@ -5,7 +5,7 @@
   "SoftwareFilters": "n/a",
   "HardwareFilters": "n/a",
   "iEEGReference": "Bipolar sensing with one contact pair per recorded hemisphere. Contact numbers are unspecified for these examples.",
-  "iEEGPlacementScheme": "Subthalamic nucleus DBS leads, LEFT / RIGHT hemisphere (channel names); Parkinson's disease",
+  "iEEGPlacementScheme": "Deep brain stimulation leads in the subthalamic nucleus. Channel names indicate the recorded hemisphere.",
   "Manufacturer": "Medtronic",
   "SamplingFrequency": 250.0,
   "RecordingDuration": 126.8,
@@ -17,5 +17,6 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 1,
-  "ManufacturersModelName": "Percept"
+  "ManufacturersModelName": "Percept",
+  "Description": "Continuous decoder input with bipolar subthalamic LFP and a numeric trigger channel. LFP samples retain the source scale without an established physical unit."
 }

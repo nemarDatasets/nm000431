@@ -1,4 +1,4 @@
 name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
-LEFT	DBS	µV	n/a	n/a	250.0	bipolar	LEFT	good	n/a	Subthalamic local field potential, left hemisphere. See README.md for amplitude scaling.
-RIGHT	DBS	µV	n/a	n/a	250.0	bipolar	RIGHT	good	n/a	Subthalamic local field potential, right hemisphere. See README.md for amplitude scaling.
+LEFT	DBS	n/a	n/a	n/a	250.0	bipolar	LEFT	good	n/a	Subthalamic local field potential, left hemisphere. See README.md for amplitude scaling.
+RIGHT	DBS	n/a	n/a	n/a	250.0	bipolar	RIGHT	good	n/a	Subthalamic local field potential, right hemisphere. See README.md for amplitude scaling.
 TRIGGER	TRIG	n/a	n/a	n/a	250.0	n/a	n/a	good	n/a	Numeric decoder markers from the FIF stimulus channel.

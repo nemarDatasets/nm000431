@@ -14,5 +14,5 @@ SamplingInterval=4000.0
 BinaryFormat=IEEE_FLOAT_32
 
 [Channel Infos]
-Ch1=RIGHT,,1.0,µV
+Ch1=RIGHT,,1.0,n/a
 Ch2=TRIGGER,,1.0,n/a
