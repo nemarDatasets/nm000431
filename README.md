@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000431-blue)](https://doi.org/10.82901/nemar.nm000431)
+
 # Activity-dependent adaptive deep brain stimulation improves gait in Parkinson's disease
 
 This BIDS iEEG derivative contains 7 continuous subthalamic local field potential recordings from 2 participants with Parkinson’s disease. The decoder examples cover 2 of the 4 participants enrolled in the feasibility trial (part 2). The upstream decoder README describes the input as processed data with aligned labels. The larger characterization cohort in part 1 is outside this subset. The signals were acquired and deposited at 250 Hz. The seven recordings total 7,504.716 seconds (2.0846 hours).
